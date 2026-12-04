@@ -1,11 +1,7 @@
 {
   "source": "oxc-project/oxc:main",
-  "lastAttempt": 1796362584116,
+  "lastAttempt": 1796362588234,
   "observations": [
-    {
-      "sha": "b4f2f4dfd38d710ae806bd0af7bf20969a4b369b",
-      "firstObserved": 1795960184032
-    },
     {
       "sha": "b69304097b246ee000c0bbb14a26c534022159f8",
       "firstObserved": 1796055300138
@@ -17,6 +13,10 @@
     {
       "sha": "5865752d3c03962f94a1aa16737ee11849babec9",
       "firstObserved": 1796271771734
+    },
+    {
+      "sha": "3f118f6c77e5be851e05b5503616aa1817f7ebda",
+      "firstObserved": 1796362588234
     }
   ]
 }
