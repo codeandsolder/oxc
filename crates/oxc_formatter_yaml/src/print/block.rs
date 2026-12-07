@@ -116,11 +116,14 @@ pub fn write_block_scalar<'a>(
             }
             blanks = 0;
             wrote_any = true;
-            let mut fill = f.fill();
-            for &word in words {
-                fill.entry(&soft_line_break_or_space(), &text(word));
+            // One word: no separator for a fill to decide
+            if let [word] = words.as_slice() {
+                write!(f, text(word));
+            } else {
+                f.fill()
+                    .entries(&soft_line_break_or_space(), words.iter().copied().map(text))
+                    .finish();
             }
-            fill.finish();
         }
         if chomping_keep {
             // Keep chomping: the trailing newlines are the VALUE
