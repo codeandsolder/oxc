@@ -1,6 +1,6 @@
 {
   "source": "oxc-project/oxc:main",
-  "lastAttempt": 1796660551767,
+  "lastAttempt": 1796745560879,
   "observations": [
     {
       "sha": "3f118f6c77e5be851e05b5503616aa1817f7ebda",
@@ -18,5 +18,9 @@
       "sha": "e41882143ac6ca30018ddcb27d393bc4d98b094e",
       "firstObserved": 1796660551767
     }
-  ]
+  ],
+  "attemptRun": {
+    "id": 48100191987,
+    "attempt": 1
+  }
 }
