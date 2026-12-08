@@ -1,0 +1,21 @@
+name: Track upstream
+
+on:
+  schedule:
+    - cron: "43 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sync:
+    uses: codeandsolder/ci-workflows/.github/workflows/upstream-tracking.yml@1c67792e41636cd6021e2c44f5e03713a382c5b7 # main
+    with:
+      upstream-repository: oxc-project/oxc
+      upstream-branch: main
+      target-branch: main
+      workflow-policy: preserve
+      rust-toolchain: repository
+      validation-script: .github/scripts/validate-upstream.sh
